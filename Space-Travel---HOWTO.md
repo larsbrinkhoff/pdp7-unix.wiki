@@ -2,9 +2,10 @@
 
 First you need to get the SIMH emulator with Graphic II support.
 
+- `sudo apt-get install libsdl2-dev`
 - `git clone https://github.com/larsbrinkhoff/simh/`
 - `cd simh`
-- `git checkout branch`
+- `git checkout lars/graphics2`
 - `make pdp7`
 - `cd ..`
 
