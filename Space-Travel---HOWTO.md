@@ -21,4 +21,4 @@ Now start Unix, log in, and start Space Travel.
 - `PATH=$PATH:$PWD/../simh/BIN make run`
 - **login:** `ken`
 - **password:** `ken`
-- **@* `st`
+- **@** `st`
