@@ -2,7 +2,7 @@
 
 First you need to get the SIMH emulator with Graphic II support.
 
-- `git clone https://github.com/larsbrinkhoff/simh`
+- `git clone https://github.com/larsbrinkhoff/simh/`
 - `cd simh`
 - `git checkout branch`
 - `make pdp7`
