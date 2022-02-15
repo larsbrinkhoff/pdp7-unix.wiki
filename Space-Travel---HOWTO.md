@@ -16,5 +16,9 @@ Second, get the PDP-7 Unix repository and build it.
 - `cd pdp7-unix`
 - `make`
 
-Now start Unix.
+Now start Unix, log in, and start Space Travel.
 
+- `PATH=$PATH:$PWD/../simh/BIN make run`
+- **login:** `ken`
+- **password:** `ken`
+- **@* `st`
