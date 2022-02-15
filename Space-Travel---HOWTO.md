@@ -16,6 +16,17 @@ Second, get the PDP-7 Unix repository and build it.
 - `cd pdp7-unix`
 - `make`
 
+Edit the configuration file `build/unixv0.simh` to disable the `g2in` and `g2out` devices, and enable `graphic2`.  It should look like this:
+
+```
+# enable TELNET in GRAPHICS-2 keyboard/display(!!)
+#set g2in ena
+#att -U g2in 12345
+set g2in disabled
+set g2out disabled
+set graphic2 enabled
+```
+
 Now start Unix, log in, and start Space Travel.
 
 - `PATH=$PATH:$PWD/../simh/BIN make run`
